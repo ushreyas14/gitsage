@@ -1,0 +1,4 @@
+google-adk[vertexai]
+httpx
+requests
+uvicorn
